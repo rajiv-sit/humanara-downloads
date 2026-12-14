@@ -1,12 +1,14 @@
 <div align="center">
 
+<img src="images/bridge-h.svg" width="88" height="88" alt="Humanara Bridge H logo">
+
 # Humanara
 
 **Understand. Assist. Connect.**
 
 A companion you can talk to, powered by OpenAI.
 
-[Visit the Humanara website](https://humanara.web.app/)
+[Windows installer](#windows-installer) · [Humanara website](https://humanara.web.app/)
 
 </div>
 
@@ -14,9 +16,11 @@ A companion you can talk to, powered by OpenAI.
 
 Some ideas are easier to talk through than to type out. Use Humanara to practice for a presentation, plan a lesson, or think through a project. Start with your own words; you don’t need to learn any commands. We call the companion **Patriot** in our story. When you set up Humanara, you choose a name of your own.
 
-## Windows download
+## Windows installer
 
-There is no public installer on this page yet. When the Windows download is available, it will be listed as **Humanara.exe** under [Releases](https://github.com/rajiv-sit/humanara-downloads/releases).
+**No public download yet.** When the Windows installer is available, look for **Humanara.exe** on the [Releases page](https://github.com/rajiv-sit/humanara-downloads/releases).
+
+**Already installed?** Open the Humanara shortcut on your Windows desktop. The installer is only needed for setup.
 
 ## From Setup to your first conversation
 
@@ -40,7 +44,7 @@ Choose a name and save it. In this walkthrough, the tester chose **Canute**. Cho
 
 ### 4. Say hello
 
-Allow microphone access when you’re ready to talk. Try, “Help me practice for my presentation.” Use the microphone button to mute yourself when you want a pause. To return later, open the desktop shortcut that Setup created instead of running Setup again.
+Allow microphone access when you’re ready to talk. Try, “Help me practice for my presentation.” Use the microphone button to mute yourself when you want a pause.
 
 ![Humanara’s main companion screen with a portrait and conversation controls](images/Main-interface.png)
 
