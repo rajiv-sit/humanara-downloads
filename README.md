@@ -12,7 +12,7 @@ A companion you can talk to, powered by OpenAI.
 
 ## Start with a conversation
 
-Some ideas are easier to talk through than to type out. Humanara gives you a place to say what’s on your mind, work through an idea out loud, or sit down with a sketch and figure out what to do next. We call the companion **Patriot** in our story. When you set up Humanara, you give yours a name of your own.
+Some ideas are easier to talk through than to type out. Use Humanara to practice for a presentation, plan a lesson, or think through a project. Start with your own words; you don’t need to learn any commands. We call the companion **Patriot** in our story. When you set up Humanara, you choose a name of your own.
 
 ## Windows download
 
@@ -40,21 +40,21 @@ Choose a name and save it. In this walkthrough, the tester chose **Canute**. Cho
 
 ### 4. Say hello
 
-The main screen is where you talk with your companion. When you’re ready to speak, allow microphone access and try a simple greeting or a question. To come back later, open the desktop shortcut that Setup created; you don’t need to run the installer again.
+Allow microphone access when you’re ready to talk. Try, “Help me practice for my presentation.” Use the microphone button to mute yourself when you want a pause. To return later, open the desktop shortcut that Setup created instead of running Setup again.
 
 ![Humanara’s main companion screen with a portrait and conversation controls](images/Main-interface.png)
 
-## A little more room to work
+## Optional tools
 
 ### Drawing board
 
-Use the design workspace when it’s easier to draw an idea than describe it. Sketch a layout, map a decision, or put your thoughts on a blank board while the conversation continues.
+Open the drawing board, choose **Pen**, pick a color, and drag on the canvas. Sketch a lesson, a plan, or an app idea. You can keep talking while you draw.
 
 ![Humanara’s drawing board with a blank design canvas and drawing controls](images/Drawing-board.png)
 
 ### Jira board
 
-Keep track of work you want to return to. Your board starts empty, ready for your own issues.
+The board starts empty. To keep track of a task, choose **New issue**, give it a title, and describe what you want to get done. Save it so you can come back to it later.
 
 ![Humanara’s local Jira board with no active issues](images/Jira-board.png)
 
