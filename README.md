@@ -8,7 +8,7 @@
 
 A companion you can talk to, powered by OpenAI.
 
-[Windows installer](#windows-installer) · [Humanara website](https://humanara.web.app/)
+[Humanara website](https://humanara.web.app/)
 
 </div>
 
@@ -16,13 +16,15 @@ A companion you can talk to, powered by OpenAI.
 
 Some ideas are easier to talk through than to type out. Use Humanara to practice for a presentation, plan a lesson, or think through a project. Start with your own words; you don’t need to learn any commands. We call the companion **Patriot** in our story. When you set up Humanara, you choose a name of your own.
 
-## Windows installer
+## Downloads
 
-**No public download yet.** When the Windows installer is available, look for **Humanara.exe** on the [Releases page](https://github.com/rajiv-sit/humanara-downloads/releases).
+**Windows:** We're testing the installer. When it's ready, **Humanara-Windows.exe** will appear on the [Releases page](https://github.com/rajiv-sit/humanara-downloads/releases). Other platforms aren't available yet.
 
 **Already installed?** Open the Humanara shortcut on your Windows desktop. The installer is only needed for setup.
 
-## From Setup to your first conversation
+## From setup to your first conversation
+
+If you have the Windows installer, follow these steps.
 
 ### 1. Open Humanara Setup
 
@@ -61,6 +63,10 @@ Open the drawing board, choose **Pen**, pick a color, and drag on the canvas. Sk
 The board starts empty. To keep track of a task, choose **New issue**, give it a title, and describe what you want to get done. Save it so you can come back to it later.
 
 ![Humanara’s local Jira board with no active issues](images/Jira-board.png)
+
+## Report a problem
+
+If something doesn't work, [tell us on GitHub](https://github.com/rajiv-sit/humanara-downloads/issues/new). Tell us your Windows version, what you were doing, and what happened. Anyone can read these reports, so leave out passwords, account details, and private screenshots.
 
 ## Follow the Humanara story
 
