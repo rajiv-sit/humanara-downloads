@@ -20,7 +20,7 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 **Windows:** We're testing the installer. When it's ready, **Humanara-Windows.exe** will appear on the [Releases page](https://github.com/rajiv-sit/humanara-downloads/releases). Other platforms aren't available yet.
 
-**Already installed?** Open the Humanara shortcut on your Windows desktop. The installer is only needed for setup.
+**Already installed?** Open **Humanara** on your desktop. If you already had a Humanara shortcut before setup, open **Humanara Windows** instead. You don’t need to run Setup again.
 
 ## From setup to your first conversation
 
@@ -36,7 +36,7 @@ Open the installer and choose **Install**. Setup opens Humanara in your browser 
 
 Choose **Sign in with OpenAI** and complete sign-in with your own ChatGPT account on the official OpenAI page. If the browser keeps that window open, return to Humanara to continue.
 
-<img src="images/Sign-in-to-Humanara.png" width="547" alt="Humanara’s Sign in with OpenAI button">
+<img src="images/Sign-in-to-Humanara.png" width="546" alt="Humanara’s Sign in with OpenAI button">
 
 ### 3. Name your companion
 
