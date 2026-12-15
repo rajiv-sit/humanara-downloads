@@ -18,7 +18,7 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 ## Downloads
 
-**Windows:** We're testing the installer. When it's ready, **Humanara-Windows.exe** will appear on the [Releases page](https://github.com/rajiv-sit/humanara-downloads/releases). Other platforms aren't available yet.
+**Windows (x64):** [Download Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.4/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.4). Other platforms aren't available yet.
 
 **Already installed?** Open **Humanara** on your desktop. If you already had a Humanara shortcut before setup, open **Humanara Windows** instead. You don’t need to run Setup again.
 
