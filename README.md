@@ -22,9 +22,9 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 **Already installed?** Open **Humanara** on your desktop. If you already had a Humanara shortcut before setup, open **Humanara Windows** instead. You don’t need to run Setup again.
 
-### macOS (Apple silicon and Intel) ? private preview
+### macOS (Apple silicon and Intel) ? public prerelease
 
-There is no public Mac download yet. The [Mac Preview 1 draft](https://github.com/rajiv-sit/humanara-downloads/releases/tag/untagged-a5fe21e6448bec7ebac1) is for testers who already have access to the draft on GitHub. It requires macOS 14 or later and Google Chrome. The preview is unsigned and not notarized; you do not need to buy an Apple Developer membership to test it on your own Mac.
+[Download Humanara-Mac-0.1.0-preview.1.zip](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-mac-preview.1/Humanara-Mac-0.1.0-preview.1.zip) or read the [Mac Preview 1 release notes](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-mac-preview.1). It requires macOS 14 or later and Google Chrome. The preview is unsigned and not notarized; you do not need to buy an Apple Developer membership to test it on your own Mac.
 
 1. Download `Humanara-Mac-0.1.0-preview.1.zip` from the draft. To check the ZIP before opening it, run `shasum -a 256 ~/Downloads/Humanara-Mac-0.1.0-preview.1.zip` (use your actual download path if different). The expected SHA-256 is `9acc3284bf0f6c7e7efa681cd7f35ed3a65d0a595e330f7552d5199f6531a3ba`. If it does not match, do not open the file.
 2. Open the ZIP in Finder, drag **Humanara.app** into **Applications**, and open it from there.
