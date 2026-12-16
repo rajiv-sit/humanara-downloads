@@ -20,13 +20,17 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 **Windows (x64) — Preview 5:** [Download the signed Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.5/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.5).
 
+**Windows SHA-256:** `94ed949636bdaded43c4ac59fb6ac198d3dfdf6d2734b17a26afaa0ad582ad75`
+
 **Updating to Preview 5?** Run the new installer once. After that, open **Humanara** on your desktop, or **Humanara Windows** if you already had a Humanara shortcut. Setup leaves existing shortcuts in place. If both names are taken, use the path Setup shows for reopening the preview.
 
-### macOS (Apple silicon and Intel) ? public prerelease
+### Earlier macOS preview (Apple silicon and Intel)
+
+Preview 5 is Windows-only. The earlier Mac preview is unchanged and was not retested for this release.
 
 [Download Humanara-Mac-0.1.0-preview.1.zip](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-mac-preview.1/Humanara-Mac-0.1.0-preview.1.zip) or read the [Mac Preview 1 release notes](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-mac-preview.1). It requires macOS 14 or later and Google Chrome. The preview is unsigned and not notarized; you do not need to buy an Apple Developer membership to test it on your own Mac.
 
-1. Download `Humanara-Mac-0.1.0-preview.1.zip` from the draft. To check the ZIP before opening it, run `shasum -a 256 ~/Downloads/Humanara-Mac-0.1.0-preview.1.zip` (use your actual download path if different). The expected SHA-256 is `9acc3284bf0f6c7e7efa681cd7f35ed3a65d0a595e330f7552d5199f6531a3ba`. If it does not match, do not open the file.
+1. Download `Humanara-Mac-0.1.0-preview.1.zip` from the Mac Preview 1 release. To check the ZIP before opening it, run `shasum -a 256 ~/Downloads/Humanara-Mac-0.1.0-preview.1.zip` (use your actual download path if different). The expected SHA-256 is `9acc3284bf0f6c7e7efa681cd7f35ed3a65d0a595e330f7552d5199f6531a3ba`. If it does not match, do not open the file.
 2. Open the ZIP in Finder, drag **Humanara.app** into **Applications**, and open it from there.
 3. If macOS says it cannot verify the developer or check the app, and you trust the download and verified the checksum, follow [Apple's instructions](https://support.apple.com/en-us/102445) for **System Settings > Privacy & Security > Open Anyway**, if offered. This applies only to Humanara. Do not override an alert that says the app is damaged or harmful.
 4. In Chrome, sign in on the official OpenAI page, name your companion, and allow microphone access when you're ready. Try one spoken reply and the drawing board. These steps still need confirmation on a Mac.
@@ -140,6 +144,10 @@ In **Under the Hood → Session settings**, the Windows preview defaults to **Fu
 Open the drawing board, choose **Pen**, pick a color, and drag on the canvas. Sketch a lesson, a plan, or an app idea. You can keep talking while you draw.
 
 ![Humanara’s drawing board with a blank design canvas and drawing controls](images/Drawing-board.png)
+
+### Under the Hood
+
+Open **Under the Hood** while working on a project to check your current workspace, review event history, and adjust the controls for file access and approvals. Use **Session settings → Interface language** to read those controls and the other views in your [preferred written language](#talk-and-build-in-your-language-on-windows). You can stay on the main screen for everyday conversation.
 
 ### Jira board
 
