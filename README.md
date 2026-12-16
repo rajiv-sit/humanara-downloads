@@ -18,9 +18,9 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 ## Downloads
 
-**Windows (x64):** [Download Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.4/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.4).
+**Windows (x64) — Preview 5:** [Download the signed Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.5/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.5).
 
-**Already installed?** Open **Humanara** on your desktop. If you already had a Humanara shortcut before setup, open **Humanara Windows** instead. You don’t need to run Setup again.
+**Updating to Preview 5?** Run the new installer once. After that, open **Humanara** on your desktop, or **Humanara Windows** if you already had a Humanara shortcut. Setup leaves existing shortcuts in place. If both names are taken, use the path Setup shows for reopening the preview.
 
 ### macOS (Apple silicon and Intel) ? public prerelease
 
@@ -43,7 +43,7 @@ Open the installer and choose **Install**. Setup opens Humanara in your browser 
 
 ### 2. Sign in with OpenAI
 
-Choose **Sign in with OpenAI** and complete sign-in with your own ChatGPT account on the official OpenAI page. If the browser keeps that window open, return to Humanara to continue.
+Choose **Sign in with OpenAI** and complete sign-in with your own ChatGPT account on the official OpenAI page. If the browser keeps that window open, return to Humanara to continue. If sign-in times out, close the failed sign-in window and try again from Humanara; you don’t need to reinstall.
 
 <img src="images/Sign-in-to-Humanara.png" width="546" alt="Humanara’s Sign in with OpenAI button">
 
@@ -53,11 +53,85 @@ Choose a name and save it. In this walkthrough, the tester chose **Canute**. Cho
 
 <img src="images/Give-name.png" width="541" alt="Naming a Humanara companion and saving the chosen name">
 
-### 4. Say hello
+### 4. Choose a folder and say hello
 
-Allow microphone access when you’re ready to talk. Try, “Help me practice for my presentation.” Use the microphone button to mute yourself when you want a pause.
+Choose a workspace folder to start talking. After setup, the camera and microphone can start automatically if you grant the requested permissions. The microphone also needs that folder; the camera does not. Either device is optional. Use the camera and microphone buttons to turn them off. Humanara remembers your choices for the next time you open the preview.
+
+Try, “Help me practice for my presentation.”
 
 ![Humanara’s main companion screen with a portrait and conversation controls](images/Main-interface.png)
+
+## Talk and build in your language on Windows
+
+Start in the main conversation and ask, “Please speak Tamil,” if that feels more natural. You don’t need to open a dashboard just to talk. If you’re planning a design or tracking work, you can also change the written controls in **Conversation**, **Under the Hood**, the **Design Dashboard** (drawing board), and the **Jira** task board. Sketch an idea, record the next step, and ask for the progress and results in the language you’re using.
+
+Say “Change the interface language to French,” or choose it directly in **Under the Hood → Session settings → Interface language**. Session settings appear on the right; if the window is narrow, click the gear in the top right first. Changing the interface does not translate saved titles, notes, commands, code, paths, or raw logs.
+
+Spoken conversation is separate. English and Tamil were heard in hands-on Windows testing. You can ask the OpenAI-powered companion to speak another language, but the 52 choices below are verified for written screens, not a guarantee of speech availability or clarity in all 52.
+
+<details>
+<summary>All 52 written interface choices</summary>
+
+| Language | Shown in Humanara |
+| --- | --- |
+| Arabic | العربية |
+| Assamese | অসমীয়া |
+| Bangla (Bengali) | বাংলা |
+| Bodo | बड़ो |
+| Chinese (Simplified) | 简体中文 |
+| Chinese (Traditional) | 繁體中文 |
+| Danish | Dansk |
+| Dogri | डोगरी |
+| Dutch | Nederlands |
+| English | English |
+| Filipino | Filipino |
+| Finnish | Suomi |
+| French | Français |
+| German | Deutsch |
+| Gujarati | ગુજરાતી |
+| Hebrew | עברית |
+| Hindi | हिन्दी |
+| Indonesian | Bahasa Indonesia |
+| Irish | Gaeilge |
+| Italian | Italiano |
+| Japanese | 日本語 |
+| Kannada | ಕನ್ನಡ |
+| Kashmiri | کٲشُر |
+| Konkani | कोंकणी |
+| Korean | 한국어 |
+| Maithili | मैथिली |
+| Malay | Bahasa Melayu |
+| Malayalam | മലയാളം |
+| Manipuri | ꯃꯤꯇꯩꯂꯣꯟ |
+| Marathi | मराठी |
+| Nepali | नेपाली |
+| Norwegian Bokmål | Norsk bokmål |
+| Odia | ଓଡ଼ିଆ |
+| Polish | Polski |
+| Portuguese | Português |
+| Punjabi | ਪੰਜਾਬੀ |
+| Romanian | Română |
+| Russian | Русский |
+| Sanskrit | संस्कृतम् |
+| Santali | ᱥᱟᱱᱛᱟᱲᱤ |
+| Scottish Gaelic | Gàidhlig |
+| Sindhi | سنڌي |
+| Sinhala | සිංහල |
+| Spanish | Español |
+| Swahili | Kiswahili |
+| Swedish | Svenska |
+| Tamil | தமிழ் |
+| Telugu | తెలుగు |
+| Turkish | Türkçe |
+| Urdu | اردو |
+| Vietnamese | Tiếng Việt |
+| Welsh | Cymraeg |
+
+</details>
+
+### Choose what your companion can do
+
+In **Under the Hood → Session settings**, the Windows preview defaults to **Full** file access and **Never ask**. **Full** runs task commands without a file sandbox, within your Windows account’s permissions. **Never ask** means Humanara won’t prompt for command approval; actions that require approval are rejected. To limit file access, pick **Workspace** or **Read**. To allow approval prompts, pick **Ask when needed**.
 
 ## Optional tools
 
