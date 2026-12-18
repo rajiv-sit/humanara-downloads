@@ -18,15 +18,15 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 ## Downloads
 
-**Windows (x64) — Preview 5:** [Download the signed Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.5/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.5).
+**Windows (x64) — Preview 6:** [Download the signed Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.6/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.6).
 
-**Windows SHA-256:** `94ed949636bdaded43c4ac59fb6ac198d3dfdf6d2734b17a26afaa0ad582ad75`
+**Windows SHA-256:** `2c819327cc66e1bb60b16564012a1c4093c73e2551ea4337555cca07b7f25913`
 
-**Updating to Preview 5?** Run the new installer once. After that, open **Humanara** on your desktop, or **Humanara Windows** if you already had a Humanara shortcut. Setup leaves existing shortcuts in place. If both names are taken, use the path Setup shows for reopening the preview.
+**Updating to Preview 6?** Run the new installer once. After that, open **Humanara** on your desktop, or **Humanara Windows** if you already had a Humanara shortcut. Setup leaves existing shortcuts in place. If both names are taken, use the path Setup shows for reopening the preview.
 
 ### Earlier macOS preview (Apple silicon and Intel)
 
-Preview 5 is Windows-only. The earlier Mac preview is unchanged and was not retested for this release.
+Preview 6 is Windows-only. The earlier Mac preview is unchanged and was not retested for this release.
 
 [Download Humanara-Mac-0.1.0-preview.1.zip](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-mac-preview.1/Humanara-Mac-0.1.0-preview.1.zip) or read the [Mac Preview 1 release notes](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-mac-preview.1). It requires macOS 14 or later and Google Chrome. The preview is unsigned and not notarized; you do not need to buy an Apple Developer membership to test it on your own Mac.
 
@@ -71,65 +71,122 @@ Start in the main conversation and ask, “Please speak Tamil,” if that feels 
 
 Say “Change the interface language to French,” or choose it directly in **Under the Hood → Session settings → Interface language**. Session settings appear on the right; if the window is narrow, click the gear in the top right first. Changing the interface does not translate saved titles, notes, commands, code, paths, or raw logs.
 
-Spoken conversation is separate. English and Tamil were heard in hands-on Windows testing. You can ask the OpenAI-powered companion to speak another language, but the 52 choices below are verified for written screens, not a guarantee of speech availability or clarity in all 52.
+Windows Preview 6 expands from 52 to **109 written interface choices**. Ask for explanations and progress in the language you prefer, whether you are talking, drawing a design, following execution Under the Hood, or tracing a task in Jira. Spoken conversation is separate: you can ask the OpenAI-powered companion to speak another language, but the written-interface list does not promise speech recognition, pronunciation, or voice quality in every choice.
 
 <details>
-<summary>All 52 written interface choices</summary>
+<summary>All 109 written interface choices</summary>
 
 | Language | Shown in Humanara |
 | --- | --- |
-| Arabic | العربية |
-| Assamese | অসমীয়া |
-| Bangla (Bengali) | বাংলা |
-| Bodo | बड़ो |
-| Chinese (Simplified) | 简体中文 |
-| Chinese (Traditional) | 繁體中文 |
-| Danish | Dansk |
-| Dogri | डोगरी |
-| Dutch | Nederlands |
+| Afrikaans | Afrikaans |
+| Albanian — Shqip | Albanian — Shqip |
+| Amharic — አማርኛ | Amharic — አማርኛ |
+| Arabic — العربية | Arabic — العربية |
+| Armenian — Հայերեն | Armenian — Հայերեն |
+| Assamese — অসমীয়া | Assamese — অসমীয়া |
+| Azerbaijani — Azərbaycanca | Azerbaijani — Azərbaycanca |
+| Basque — Euskara | Basque — Euskara |
+| Belarusian — Беларуская | Belarusian — Беларуская |
+| Bengali (Bangla) — বাংলা | Bengali (Bangla) — বাংলা |
+| Bodo | brx — बड़ो |
+| Bosnian — Bosanski | Bosnian — Bosanski |
+| Bulgarian — Български | Bulgarian — Български |
+| Burmese (Myanmar) — မြန်မာဘာသာ | Burmese (Myanmar) — မြန်မာဘာသာ |
+| Catalan — Català | Catalan — Català |
+| Cebuano — Sinugbuanong Binisaya | Cebuano — Sinugbuanong Binisaya |
+| Central Kurdish (Sorani) — کوردیی سۆرانی | Central Kurdish (Sorani) — کوردیی سۆرانی |
+| Chinese (Simplified) — 简体中文 | Chinese (Simplified) — 简体中文 |
+| Chinese (Traditional) — 繁體中文 | Chinese (Traditional) — 繁體中文 |
+| Croatian — Hrvatski | Croatian — Hrvatski |
+| Czech — Čeština | Czech — Čeština |
+| Danish — Dansk | Danish — Dansk |
+| Dogri — डोगरी | Dogri — डोगरी |
+| Dutch — Nederlands | Dutch — Nederlands |
 | English | English |
+| Estonian — Eesti keel | Estonian — Eesti keel |
 | Filipino | Filipino |
-| Finnish | Suomi |
-| French | Français |
-| German | Deutsch |
-| Gujarati | ગુજરાતી |
-| Hebrew | עברית |
-| Hindi | हिन्दी |
-| Indonesian | Bahasa Indonesia |
-| Irish | Gaeilge |
-| Italian | Italiano |
-| Japanese | 日本語 |
-| Kannada | ಕನ್ನಡ |
-| Kashmiri | کٲشُر |
-| Konkani | कोंकणी |
-| Korean | 한국어 |
-| Maithili | मैथिली |
-| Malay | Bahasa Melayu |
-| Malayalam | മലയാളം |
-| Manipuri | ꯃꯤꯇꯩꯂꯣꯟ |
-| Marathi | मराठी |
-| Nepali | नेपाली |
-| Norwegian Bokmål | Norsk bokmål |
-| Odia | ଓଡ଼ିଆ |
-| Polish | Polski |
-| Portuguese | Português |
-| Punjabi | ਪੰਜਾਬੀ |
-| Romanian | Română |
-| Russian | Русский |
-| Sanskrit | संस्कृतम् |
-| Santali | ᱥᱟᱱᱛᱟᱲᱤ |
-| Scottish Gaelic | Gàidhlig |
-| Sindhi | سنڌي |
-| Sinhala | සිංහල |
-| Spanish | Español |
-| Swahili | Kiswahili |
-| Swedish | Svenska |
-| Tamil | தமிழ் |
-| Telugu | తెలుగు |
-| Turkish | Türkçe |
-| Urdu | اردو |
-| Vietnamese | Tiếng Việt |
-| Welsh | Cymraeg |
+| Finnish — Suomi | Finnish — Suomi |
+| French — Français | French — Français |
+| Galician — Galego | Galician — Galego |
+| Georgian — ქართული | Georgian — ქართული |
+| German — Deutsch | German — Deutsch |
+| Greek — Ελληνικά | Greek — Ελληνικά |
+| Guaraní (Paraguayan) — Avañe’ẽ | Guaraní (Paraguayan) — Avañe’ẽ |
+| Gujarati — ગુજરાતી | Gujarati — ગુજરાતી |
+| Haitian Creole — Kreyòl ayisyen | Haitian Creole — Kreyòl ayisyen |
+| Hausa (Latin) — Hausa | Hausa (Latin) — Hausa |
+| Hawaiian — ʻŌlelo Hawaiʻi | Hawaiian — ʻŌlelo Hawaiʻi |
+| Hebrew — עברית | Hebrew — עברית |
+| Hindi — हिन्दी | Hindi — हिन्दी |
+| Hungarian — Magyar | Hungarian — Magyar |
+| Icelandic — Íslenska | Icelandic — Íslenska |
+| Igbo | Igbo |
+| Indonesian — Bahasa Indonesia | Indonesian — Bahasa Indonesia |
+| Irish — Gaeilge | Irish — Gaeilge |
+| Italian — Italiano | Italian — Italiano |
+| Japanese — 日本語 | Japanese — 日本語 |
+| Javanese — Basa Jawa | Javanese — Basa Jawa |
+| Kannada — ಕನ್ನಡ | Kannada — ಕನ್ನಡ |
+| Kashmiri | ks — کٲشُر |
+| Kazakh — Қазақ тілі | Kazakh — Қазақ тілі |
+| Khmer — ភាសាខ្មែរ | Khmer — ភាសាខ្មែរ |
+| Konkani — कोंकणी | Konkani — कोंकणी |
+| Korean — 한국어 | Korean — 한국어 |
+| Kyrgyz — Кыргызча | Kyrgyz — Кыргызча |
+| Lao — ພາສາລາວ | Lao — ພາສາລາວ |
+| Latvian — Latviešu valoda | Latvian — Latviešu valoda |
+| Lithuanian — Lietuvių kalba | Lithuanian — Lietuvių kalba |
+| Macedonian — Македонски | Macedonian — Македонски |
+| Maithili — मैथिली | Maithili — मैथिली |
+| Malay — Bahasa Melayu | Malay — Bahasa Melayu |
+| Malayalam — മലയാളം | Malayalam — മലയാളം |
+| Maltese — Malti | Maltese — Malti |
+| Manipuri — ꯃꯤꯇꯩꯂꯣꯟ | Manipuri — ꯃꯤꯇꯩꯂꯣꯟ |
+| Māori — Te reo Māori | Māori — Te reo Māori |
+| Marathi — मराठी | Marathi — मराठी |
+| Mongolian (Cyrillic) — Монгол (кирилл) | Mongolian (Cyrillic) — Монгол (кирилл) |
+| Nepali — नेपाली | Nepali — नेपाली |
+| Norwegian Bokmål — Norsk bokmål | Norwegian Bokmål — Norsk bokmål |
+| Odia — ଓଡ଼ିଆ | Odia — ଓଡ଼ିଆ |
+| Oromo — Afaan Oromoo | Oromo — Afaan Oromoo |
+| Pashto — پښتو | Pashto — پښتو |
+| Persian — فارسی | Persian — فارسی |
+| Polish — Polski | Polish — Polski |
+| Portuguese — Português | Portuguese — Português |
+| Punjabi — ਪੰਜਾਬੀ | Punjabi — ਪੰਜਾਬੀ |
+| Quechua (Cusco) — Qusqu Qhichwa | Quechua (Cusco) — Qusqu Qhichwa |
+| Romanian — Română | Romanian — Română |
+| Russian — Русский | Russian — Русский |
+| Samoan — Gagana Sāmoa | Samoan — Gagana Sāmoa |
+| Sanskrit — संस्कृतम् | Sanskrit — संस्कृतम् |
+| Santali | sat — ᱥᱟᱱᱛᱟᱲᱤ |
+| Scottish Gaelic — Gàidhlig | Scottish Gaelic — Gàidhlig |
+| Serbian (Cyrillic) — Српски (ћирилица) | Serbian (Cyrillic) — Српски (ћирилица) |
+| Sindhi — سنڌي | Sindhi — سنڌي |
+| Sinhala — සිංහල | Sinhala — සිංහල |
+| Slovak — Slovenčina | Slovak — Slovenčina |
+| Slovenian — Slovenščina | Slovenian — Slovenščina |
+| Somali — Soomaali | Somali — Soomaali |
+| Spanish — Español | Spanish — Español |
+| Sundanese — Basa Sunda | Sundanese — Basa Sunda |
+| Swahili — Kiswahili | Swahili — Kiswahili |
+| Swedish — Svenska | Swedish — Svenska |
+| Tajik — Тоҷикӣ | Tajik — Тоҷикӣ |
+| Tamil — தமிழ் | Tamil — தமிழ் |
+| Telugu — తెలుగు | Telugu — తెలుగు |
+| Thai — ไทย | Thai — ไทย |
+| Tigrinya — ትግርኛ | Tigrinya — ትግርኛ |
+| Tongan — Lea faka-Tonga | Tongan — Lea faka-Tonga |
+| Turkish — Türkçe | Turkish — Türkçe |
+| Turkmen — Türkmençe | Turkmen — Türkmençe |
+| Ukrainian — Українська | Ukrainian — Українська |
+| Urdu — اردو | Urdu — اردو |
+| Uzbek — Oʻzbekcha | Uzbek — Oʻzbekcha |
+| Vietnamese — Tiếng Việt | Vietnamese — Tiếng Việt |
+| Welsh — Cymraeg | Welsh — Cymraeg |
+| Xhosa — isiXhosa | Xhosa — isiXhosa |
+| Yoruba — Yorùbá | Yoruba — Yorùbá |
+| Zulu — isiZulu | Zulu — isiZulu |
 
 </details>
 
