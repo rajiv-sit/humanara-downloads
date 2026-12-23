@@ -18,7 +18,7 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 ## Downloads
 
-**Windows (x64) — Preview 7:** [Download the signed Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.7/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.7).
+**[Download Humanara for Windows (x64) — Preview 7](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.7/Humanara-Windows.exe)** · [Release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.7)
 
 **Windows SHA-256:** `6509a5e6e754e65748010920b89d46e1fc83e4164c6164f0f846f32df2c02b5e`
 
@@ -29,6 +29,10 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 - Choose a **Male** or **Female** companion mascot. This changes the on-screen portrait, not the companion's voice or name.
 - The **Conversation** view has updated controls for starting and ending voice, and for turning the microphone and camera on or off.
 - **Design Dashboard** is for drawing and sketching, **Jira** is for tracking tasks, and **Under the Hood** keeps Controls & access, Codex Voice status, and local RAM and disk in the right-hand panel. In a narrower window it opens as a drawer.
+
+| Male mascot | Female mascot |
+| --- | --- |
+| ![Humanara Conversation with the male mascot](images/pc-mascot-male.jpg) | ![Humanara Conversation with the female mascot](images/pc-mascot-female.jpg) |
 
 ### Earlier macOS preview (Apple silicon and Intel)
 
@@ -49,27 +53,19 @@ If you have the Windows installer, follow these steps.
 
 Open the installer and choose **Install**. Setup opens Humanara in your browser when it finishes.
 
-<img src="images/Humanara-setup.png" width="503" alt="Humanara Setup with its Install button">
-
 ### 2. Sign in with OpenAI
 
 Choose **Sign in with OpenAI** and complete sign-in with your own ChatGPT account on the official OpenAI page. If the browser keeps that window open, return to Humanara to continue. If sign-in times out, close the failed sign-in window and try again from Humanara; you don’t need to reinstall.
 
-<img src="images/Sign-in-to-Humanara.png" width="546" alt="Humanara’s Sign in with OpenAI button">
-
 ### 3. Name your companion
 
 Choose a name and save it. In this walkthrough, the tester chose **Canute**. Choose whatever feels right for your companion.
-
-<img src="images/Give-name.png" width="541" alt="Naming a Humanara companion and saving the chosen name">
 
 ### 4. Choose a folder and say hello
 
 Choose a workspace folder to start talking. After setup, the camera and microphone can start automatically if you grant the requested permissions. The microphone also needs that folder; the camera does not. Either device is optional. Use the camera and microphone buttons to turn them off. Humanara remembers your choices for the next time you open the preview.
 
 Try, “Help me practice for my presentation.”
-
-![Humanara’s main companion screen with a portrait and conversation controls](images/Main-interface.png)
 
 ## Talk and build in your language on Windows
 
@@ -206,8 +202,6 @@ In **Under the Hood → Session settings**, the Windows preview defaults to **Fu
 
 Open the drawing board, choose **Pen**, pick a color, and drag on the canvas. Sketch a lesson, a plan, or an app idea. You can keep talking while you draw.
 
-![Humanara’s drawing board with a blank design canvas and drawing controls](images/Drawing-board.png)
-
 ### Under the Hood
 
 Open **Under the Hood** while working on a project to check your current workspace, review event history, and adjust the controls for file access and approvals. Use **Session settings → Interface language** to read those controls and the other views in your [preferred written language](#talk-and-build-in-your-language-on-windows). You can stay on the main screen for everyday conversation.
@@ -215,8 +209,6 @@ Open **Under the Hood** while working on a project to check your current workspa
 ### Jira board
 
 The board starts empty. To keep track of a task, choose **New issue**, give it a title, and describe what you want to get done. Save it so you can come back to it later.
-
-![Humanara’s local Jira board with no active issues](images/Jira-board.png)
 
 ## Report a problem
 
