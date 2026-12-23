@@ -18,15 +18,21 @@ Some ideas are easier to talk through than to type out. Use Humanara to practice
 
 ## Downloads
 
-**Windows (x64) — Preview 6:** [Download the signed Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.6/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.6).
+**Windows (x64) — Preview 7:** [Download the signed Humanara-Windows.exe](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.7/Humanara-Windows.exe). See the [release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.7).
 
-**Windows SHA-256:** `2c819327cc66e1bb60b16564012a1c4093c73e2551ea4337555cca07b7f25913`
+**Windows SHA-256:** `6509a5e6e754e65748010920b89d46e1fc83e4164c6164f0f846f32df2c02b5e`
 
-**Updating to Preview 6?** Run the new installer once. After that, open **Humanara** on your desktop, or **Humanara Windows** if you already had a Humanara shortcut. Setup leaves existing shortcuts in place. If both names are taken, use the path Setup shows for reopening the preview.
+**Updating to Preview 7?** Run the new installer once. After that, open **Humanara** on your desktop, or **Humanara Windows** if you already had a Humanara shortcut. Setup leaves existing shortcuts in place. If both names are taken, use the path Setup shows for reopening the preview.
+
+### What's new in Preview 7
+
+- Choose a **Male** or **Female** companion mascot. This changes the on-screen portrait, not the companion's voice or name.
+- The **Conversation** view has updated controls for starting and ending voice, and for turning the microphone and camera on or off.
+- **Design Dashboard** is for drawing and sketching, **Jira** is for tracking tasks, and **Under the Hood** keeps Controls & access, Codex Voice status, and local RAM and disk in the right-hand panel. In a narrower window it opens as a drawer.
 
 ### Earlier macOS preview (Apple silicon and Intel)
 
-Preview 6 is Windows-only. The earlier Mac preview is unchanged and was not retested for this release.
+Preview 7 is Windows-only. The earlier Mac preview is unchanged and was not retested for this release.
 
 [Download Humanara-Mac-0.1.0-preview.1.zip](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-mac-preview.1/Humanara-Mac-0.1.0-preview.1.zip) or read the [Mac Preview 1 release notes](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-mac-preview.1). It requires macOS 14 or later and Google Chrome. The preview is unsigned and not notarized; you do not need to buy an Apple Developer membership to test it on your own Mac.
 
@@ -71,7 +77,7 @@ Start in the main conversation and ask, “Please speak Tamil,” if that feels 
 
 Say “Change the interface language to French,” or choose it directly in **Under the Hood → Session settings → Interface language**. Session settings appear on the right; if the window is narrow, click the gear in the top right first. Changing the interface does not translate saved titles, notes, commands, code, paths, or raw logs.
 
-Windows Preview 6 expands from 52 to **109 written interface choices**. Ask for explanations and progress in the language you prefer, whether you are talking, drawing a design, following execution Under the Hood, or tracing a task in Jira. Spoken conversation is separate: you can ask the OpenAI-powered companion to speak another language, but the written-interface list does not promise speech recognition, pronunciation, or voice quality in every choice.
+Windows Preview 7 retains **109 written interface choices**. Ask for explanations and progress in the language you prefer, whether you are talking, drawing a design, following execution Under the Hood, or tracing a task in Jira. Spoken conversation is separate: you can ask the OpenAI-powered companion to speak another language, but the written-interface list does not promise speech recognition, pronunciation, or voice quality in every choice.
 
 <details>
 <summary>All 109 written interface choices</summary>
