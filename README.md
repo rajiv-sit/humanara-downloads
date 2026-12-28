@@ -25,10 +25,11 @@ reviews, ran checks in Google Cloud, and carried the change through a reviewed
 merge. Jira recorded the result. Codex and the development tools worked behind
 the scenes.
 
-In his own comparison, Rajiv found the ChatGPT conversation paired with Codex
-faster and more convenient than the direct API voice setup he tried. He also
-found it more natural in conversation and better at carrying his context
-forward. This describes his test experience, not a measured speed benchmark.
+Rajiv tested both voice routes. In the direct API voice setup he tried, some
+replies dropped words or stopped early, and that route was set up for
+conversation only. With ChatGPT conversation paired with Codex, he found it
+faster and easier to get work done, and the conversation picked up his context
+more naturally. This describes the Humanara setups he tried.
 
 [Read the pilot story on Humanara](https://humanara.web.app/#voice-to-delivery).
 The engineering workflow is not a feature of the downloads below.
