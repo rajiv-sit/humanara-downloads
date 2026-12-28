@@ -31,6 +31,13 @@ conversation only. With ChatGPT conversation paired with Codex, he found it
 faster and easier to get work done, and the conversation picked up his context
 more naturally. This describes the Humanara setups he tried.
 
+In a separate Android test, America spoke a build request aloud to Nova, the
+named Humanara Companion on our test phone. Nova started the Google Cloud job.
+We also verified a signed ARM64 update and checked a small change on the phone
+in related pilot runs. Rajiv separately observed Nova start a cloud build,
+retrieve the APK, and install it after disconnecting from the PC. These
+were private tests, not an Android download.
+
 [Read the pilot story on Humanara](https://humanara.web.app/#voice-to-delivery).
 The engineering workflow is not a feature of the downloads below.
 
