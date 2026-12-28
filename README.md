@@ -16,6 +16,23 @@ A companion you can talk to, powered by OpenAI.
 
 Some ideas are easier to talk through than to type out. Use Humanara to practice for a presentation, plan a lesson, or think through a project. Start with your own words; you don’t need to learn any commands. We call the companion **Patriot** in our story. When you set up Humanara, you choose a name of your own.
 
+## One spoken task, one completed change
+
+In a private PC pilot, Rajiv spoke directly to America and asked it to pick a
+small Jira task. He did not need a terminal, a typed prompt, or agents to
+manage. They could keep talking while America coordinated two independent
+reviews, ran checks in Google Cloud, and carried the change through a reviewed
+merge. Jira recorded the result. Codex and the development tools worked behind
+the scenes.
+
+In his own comparison, Rajiv found the ChatGPT conversation paired with Codex
+faster and more convenient than the direct API voice setup he tried. He also
+found it more natural in conversation and better at carrying his context
+forward. This describes his test experience, not a measured speed benchmark.
+
+[Read the pilot story on Humanara](https://humanara.web.app/#voice-to-delivery).
+The engineering workflow is not a feature of the downloads below.
+
 ## Downloads
 
 **[Download Humanara for Windows (x64) — Preview 7](https://github.com/rajiv-sit/humanara-downloads/releases/download/v0.1.0-preview.7/Humanara-Windows.exe)** · [Release notes and checksum](https://github.com/rajiv-sit/humanara-downloads/releases/tag/v0.1.0-preview.7)
